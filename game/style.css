@@ -1,0 +1,17 @@
+/* Lullock's page shell: a quiet, dark room for the canvas to glow in. */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0a0e22;
+  overflow: hidden;
+}
+
+#scene {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: pointer;
+}
